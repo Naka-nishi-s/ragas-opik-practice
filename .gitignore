@@ -1,0 +1,4 @@
+venv/
+vectorDB/
+__pycache__/
+*.pyc
